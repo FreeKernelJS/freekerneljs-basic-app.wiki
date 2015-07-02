@@ -8,7 +8,7 @@ For easy maintenance we recommend to separate views in different folders, where 
 For example, the view that represents the home page will be located under `views/home`.  
 For full details about the App structure: [App structure in details](https://github.com/FreeKernelJS/freekerneljs-basic-app/wiki#structure).
 
-This template was built with [AngularJS](https://docs.angularjs.org/api), so you must have a knowledge about how to work with this framework.
+> This template was built with [AngularJS](https://docs.angularjs.org/api), so you must have a knowledge about how to work with this framework.
 
 #### To create a new view follow these steps:
 1. **Create a new folder** under `app/src/views` and give it a descriptive name. This name will be used as the page URL so no spaces are allowed.
