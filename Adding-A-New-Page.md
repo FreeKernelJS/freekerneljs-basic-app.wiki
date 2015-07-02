@@ -1,6 +1,6 @@
 # Adding A New Page
 
-Each page in the application is being represented by a single view.
+Each page in the application is being represented by a single view.  
 Each view has (at least) one HTML template which contains the structure of the page, and a controller to manage actions and logic on that structure.
 
 All views are located inside the `src` folder under `views`: `app/src/views`.  
