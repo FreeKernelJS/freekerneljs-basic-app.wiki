@@ -1,5 +1,3 @@
-# Adding A New Service
-
 Services are modules that supply different services (obviously) to the application: it could be used as utilities, and to organize and share code across your app.  
 In AngularJS language it could be some kind of [a provider](https://docs.angularjs.org/guide/providers), a service, or a factory.
 
