@@ -1,5 +1,3 @@
-# Adding A New Page
-
 Each page in the application is being represented by a single View.  
 Each Viewhas (at least) one HTML template which contains the structure of the page, and a controller to manage actions and logic on that structure.
 
