@@ -1,5 +1,3 @@
-# Adding A New Widget
-
 Each Widget in the application represent a single UI component, referring to as a [directive](https://docs.angularjs.org/guide/directive) in AngularJS.
 
 All Widgets are located inside the `src` folder under `widgets`: `app/src/widgets`.  
